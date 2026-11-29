@@ -35,6 +35,7 @@ jobs:
 
       - name: Build static site
         env:
+          NODE_ENV: production
           GITHUB_PAGES: "true"
         run: |
           npm run build

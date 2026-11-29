@@ -297,6 +297,34 @@ body {
   box-shadow: var(--shadow-lg);
 }
 
+.tw-bottom-banner {
+  background-color: var(--brand);
+  border-top: 2px solid var(--accent);
+  box-shadow: 0 -4px 20px rgba(5, 28, 44, 0.14);
+}
+
+.tw-bottom-banner-link {
+  color: var(--surface);
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard),
+    transform var(--dur-fast) var(--ease-standard);
+}
+
+.tw-bottom-banner-link:hover {
+  background-color: var(--accent);
+  color: var(--surface);
+}
+
+.tw-bottom-banner-link:focus-visible {
+  outline: 2px solid var(--surface);
+  outline-offset: 2px;
+}
+
+.tw-bottom-banner-link:active {
+  transform: scale(0.99);
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }

@@ -25,6 +25,7 @@ import { LevelingEngineView } from './LevelingEngineView';
 import { ParametersView } from './ParametersView';
 import { CsvImportModal } from './CsvImportModal';
 import { ResetConfirmModal } from './ResetConfirmModal';
+import { PersistentDownloadBanner } from './PersistentDownloadBanner';
 
 const STORAGE_KEY = 'theseus-workshop-boq-bid-leveling-v1';
 
@@ -398,7 +399,7 @@ export function BidLevelingApp() {
         </motion.div>
       </main>
 
-      <footer className="mx-auto w-full max-w-[1400px] px-4 py-6 sm:px-6 lg:px-10">
+      <footer className="mx-auto w-full max-w-[1400px] px-4 pt-6 pb-24 sm:px-6 sm:pb-20 lg:px-10">
         <p
           className="text-center text-[12px]"
           style={{
@@ -411,6 +412,8 @@ export function BidLevelingApp() {
           not retain any user data.
         </p>
       </footer>
+
+      <PersistentDownloadBanner />
 
       <CsvImportModal
         open={csvModalOpen}
