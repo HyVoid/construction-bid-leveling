@@ -1,0 +1,24 @@
+name: "🐛 Report a Formula or Compatibility Issue"
+description: "Spotted an error in the web demo or Excel workbook? Let us know so we can fix it fast."
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Where did the issue happen?"
+      options:
+        - "Offline Excel Workbook (.xlsx) — Microsoft 365 / Excel 2021+"
+        - "Offline Excel Workbook (.xlsx) — Older Excel (2019 / 2016)"
+        - "Google Sheets Preview"
+        - "Free Interactive Web Demo (Browser)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "What happened?"
+      description: "Mention the sheet name (e.g., 03_Bid Leveling Dashboard), cell error (e.g., #SPILL!, #NAME?), or steps to reproduce."
+    validations:
+      required: true

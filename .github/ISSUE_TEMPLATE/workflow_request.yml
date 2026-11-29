@@ -1,0 +1,43 @@
+name: "💡 Request a Feature or New Excel Decision Toolkit"
+description: "Need a tweak to this bid leveling sheet—or another ready-to-use Excel tool for a daily work headache?"
+title: "[Request]: "
+labels: ["enhancement", "toolkit-idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell us about the commercial or operational bottleneck you're facing. Popular requests often get added to this template or turned into new plug-and-play toolkits at **Theseus Workshop**.
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: "What best describes your role?"
+      options:
+        - "Quantity Surveyor / Estimator"
+        - "General Contractor / Builder / Subcontractor"
+        - "Project Manager / Site Engineer"
+        - "Procurement / Commercial Manager"
+        - "Small Business Owner / Operations"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: "What decision or spreadsheet task takes you too much time right now?"
+      description: "Example: Comparing 5+ bidders instead of 3, tracking subcontractor variation orders, or forecasting monthly cash flow."
+      placeholder: "Describe the workflow problem you want to solve faster..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "How often do you run into this task?"
+      options:
+        - "Every week"
+        - "Every month / per project"
+        - "Occasionally (a few times a year)"
+    validations:
+      required: false

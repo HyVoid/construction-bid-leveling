@@ -1,11 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Questions & workflow fit"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions"
-    about: "Ask about bid evaluation workflows, BOQ inputs, normalization rules, and interpreting commercial risk flags."
-  - name: "Ideas & feature requests"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas"
-    about: "Suggest additional tender scenarios, bid comparison checks, procurement controls, or reporting improvements."
-  - name: "Product updates"
-    url: "https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates"
-    about: "Follow product maintenance notes and meaningful improvements."
+  - name: "📥 Download the Free Excel Bid Leveling Workbook (.xlsx)"
+    url: "https://theseusworkshop.com/l/ticni?utm_source=github&utm_medium=issue_chooser&utm_campaign=boq_bid_leveling"
+    about: "Get the complete offline Microsoft Excel file on a Free / Pay What You Want ($0+) basis."
+  - name: "🧰 Browse More Ready-to-Use Excel Decision Toolkits"
+    url: "https://theseusworkshop.com/?utm_source=github&utm_medium=issue_chooser&utm_campaign=store_discovery"
+    about: "Explore plug-and-play Excel workflows for construction estimating, cost control, and business analysis."
