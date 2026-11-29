@@ -848,6 +848,18 @@ Les décisions commerciales finales doivent tenir compte de la conformité du p�
 </details>
 
 
+## Questions, commentaires & mises à jour du produit
+
+Ce dépôt fait partie de la collection **Theseus Workshop** d'outils légers et réutilisables d'aide à la décision commerciale. Vos commentaires sont les bienvenus, y compris les questions sur l'utilisation du classeur, les lacunes du flux de travail, les problèmes de calcul reproductibles et les idées d'amélioration de l'outil.
+
+- **Questions et aide à l'utilisation :** [Ouvrir une discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Idées et suggestions de flux de travail :** [Partager une idée](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Mises à jour du produit :** [Suivre les mises à jour](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Bogues techniques :** Utilisez le formulaire [**Signaler un bug**](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml) de ce dépôt. Veuillez inclure la version du classeur / de l'outil, le domaine de flux de travail concerné (p. ex. mappage du BOQ, normalisation des offres, contrôle du prix unitaire), le résultat attendu par rapport au résultat réel et les étapes de reproduction.
+
+### Avis de confidentialité et de traitement des données
+
+Ne soumettez pas d'adresses de clients, de plans de construction, de documents d'appel d'offres réels, de soumissions de sous-traitants ni de tarifs d'offres réels. Utilisez des exemples synthétiques ou suffisamment anonymisés lors du signalement d'un problème. Ne publiez pas de classeurs bruts, de données clients / fournisseurs / employés / locataires / propriétés / investisseurs / production / paie / transactions, de données commerciales confidentielles, d'identifiants ou de captures d'écran contenant des informations sensibles dans les issues ou discussions publiques de GitHub.
 ---
 
 ## Autres outils de cette série

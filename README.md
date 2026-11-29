@@ -467,6 +467,18 @@ Once this matrix simplifies your bid comparisons, explore the rest of our practi
 - [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a complete BOQ.
 - [DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations) — Apply DIN 743 shaft calculation standards directly to engineering design decisions.
 
+## Questions, Feedback & Product Updates
+
+This repository is part of the **Theseus Workshop** collection of lightweight, reusable business decision-support tools. Feedback is welcome, including questions about how to use the workbook, workflow gaps, reproducible calculation problems, and ideas for improving the tool.
+
+- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Technical bugs:** Use the [**Report a bug**](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml) issue form in this repository. Please include the workbook / tool version, the relevant workflow area (e.g., BOQ mapping, bid normalization, unit-rate check), expected vs. actual result, and reproducible steps.
+
+### Privacy & Data Handling Notice
+
+Do not submit client addresses, construction drawings, live tender documents, subcontractor quotes, or actual bid rates. Use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
 ---
 
 ## License

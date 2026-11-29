@@ -848,6 +848,18 @@ Definitieve commerciële beslissingen moeten rekening houden met scopenaleving, 
 </details>
 
 
+## Vragen, feedback & productupdates
+
+Deze repository maakt deel uit van de **Theseus Workshop**-collectie van lichtgewicht, herbruikbare besluitondersteuningstools voor bedrijven. Feedback is welkom, inclusief vragen over het gebruik van het werkboek, hiaten in de workflow, reproduceerbare rekenproblemen en ideeën om de tool te verbeteren.
+
+- **Vragen en gebruikhulp:** [Open een discussie](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideeën en workflow-suggesties:** [Deel een idee](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Productupdates:** [Volg productupdates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Technische bugs:** Gebruik het [**Report a bug**](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml)-issueformulier in deze repository. Vermeld de versie van het werkboek / de tool, het betreffende workflow-gebied (bijv. BOQ-koppeling, offerte-normalisatie, eenheidsprijscontrole), verwacht vs. feitelijk resultaat en stappen om het probleem te reproduceren.
+
+### Kennisgeving over privacy en gegevensverwerking
+
+Dien geen klantadressen, bouwtekeningen, echte aanbestedingsdocumenten, offertes van onderaannemers of werkelijke offerteprijzen in. Gebruik synthetische of voldoende geanonimiseerde voorbeelden bij het melden van een probleem. Publiceer geen ruwe werkboeken, klant-/leverancier-/medewerker-/huurder-/vastgoed-/investeerder-/productie-/loon-/transactiegegevens, vertrouwelijke commerciële gegevens, inloggegevens of screenshots met gevoelige informatie in openbare GitHub-issues of -discussies.
 ---
 
 ## Andere Tools In Deze Serie

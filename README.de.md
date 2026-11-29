@@ -848,6 +848,18 @@ Finale kaufmännische Entscheidungen sollten Umfangskonformität, Bauausführung
 </details>
 
 
+## Fragen, Feedback & Produkt-Updates
+
+Dieses Repository ist Teil der Sammlung **Theseus Workshop** von leichtgewichtigen, wiederverwendbaren Entscheidungsunterstützungstools für Unternehmen. Wir freuen uns über Feedback, einschließlich Fragen zur Verwendung der Arbeitsmappe, Lücken im Workflow, reproduzierbaren Berechnungsproblemen und Ideen zur Verbesserung des Tools.
+
+- **Fragen und Hilfe zur Verwendung:** [Diskussion öffnen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideen und Workflow-Vorschläge:** [Idee teilen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Produkt-Updates:** [Produkt-Updates folgen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Technische Fehler:** Verwenden Sie das [**Report a bug**](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml)-Issue-Formular in diesem Repository. Bitte geben Sie die Version der Arbeitsmappe / des Tools, den betroffenen Workflow-Bereich (z. B. BOQ-Zuordnung, Angebotsnormalisierung, Einheitspreisprüfung), erwartetes vs. tatsächliches Ergebnis und Schritte zur Reproduktion an.
+
+### Hinweis zu Datenschutz und Datenverarbeitung
+
+Reichen Sie keine Kundenadressen, Bauzeichnungen, echte Ausschreibungsunterlagen, Angebote von Nachunternehmern oder tatsächliche Angebotspreise ein. Verwenden Sie bei der Meldung eines Problems synthetische oder ausreichend anonymisierte Beispiele. Veröffentlichen Sie keine rohen Arbeitsmappen, Kunden-/Lieferanten-/Mitarbeiter-/Mieter-/Immobilien-/Investoren-/Produktions-/Lohn-/Transaktionsdaten, vertrauliche Geschäftsdaten, Zugangsdaten oder Screenshots mit sensiblen Informationen in öffentlichen GitHub-Issues oder -Diskussionen.
 ---
 
 ## Weitere Tools dieser Reihe

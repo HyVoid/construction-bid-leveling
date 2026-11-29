@@ -848,6 +848,18 @@ Las decisiones comerciales finales deben considerar el cumplimiento del alcance,
 </details>
 
 
+## Preguntas, comentarios y actualizaciones del producto
+
+Este repositorio forma parte de la colección **Theseus Workshop** de herramientas ligeras y reutilizables de apoyo a la decisión empresarial. Agradecemos tus comentarios, incluidas las preguntas sobre cómo usar el libro de trabajo, las lagunas del flujo de trabajo, los problemas de cálculo reproducibles y las ideas para mejorar la herramienta.
+
+- **Preguntas y ayuda de uso:** [Abrir una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas y sugerencias de flujo de trabajo:** [Compartir una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Actualizaciones del producto:** [Seguir las actualizaciones](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Errores técnicos:** Usa el formulario [**Report a bug**](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml) de este repositorio. Incluye la versión del libro de trabajo / la herramienta, el área de flujo de trabajo correspondiente (p. ej., mapeo del BOQ, normalización de ofertas, comprobación del precio unitario), el resultado esperado frente al real y los pasos para reproducirlo.
+
+### Aviso de privacidad y tratamiento de datos
+
+No envíes direcciones de clientes, planos de construcción, documentos reales de licitación, cotizaciones de subcontratistas ni precios reales de ofertas. Usa ejemplos sintéticos o debidamente anonimizados al informar de un problema. No publiques libros de trabajo sin procesar, datos de clientes / proveedores / empleados / inquilinos / propiedades / inversores / producción / nóminas / transacciones, datos comerciales confidenciales, credenciales ni capturas de pantalla con información sensible en issues o discusiones públicas de GitHub.
 ---
 
 ## Otras herramientas de esta serie
