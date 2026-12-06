@@ -22,7 +22,7 @@ Compare competing subcontractor quotes on a true like-for-like basis, automatica
 > **Get started in under 60 seconds:**
 >
 > - [📥 Download the Free Offline Excel Bid Leveling Template (.xlsx — Pay What You Want, $0+)](https://theseusworkshop.com/l/ticni?utm_source=github&utm_medium=GitHub%20README)
-> - [🌐 Try the Instant Interactive Web Demo (Browser-Based, Zero Signup)](https://hyvoid.github.io/construction-bid-leveling-excel-template/)
+> - [🌐 Try the Instant Interactive Web Demo (Browser-Based, Zero Signup)](https://hyvoid.github.io/construction-bid-leveling/)
 > - 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`construction-bid-leveling-excel-template`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
 
 ---
@@ -85,7 +85,7 @@ Switch to the dashboard tab. Everything updates in one click to reveal:
 
 | How You Want to Use It | Best Option | Why It Fits |
 |---|---|---|
-| **Quick 2-Minute Test Drive** | [🌐 Free Interactive Web Tool](https://hyvoid.github.io/construction-bid-leveling-excel-template/) | Open right in your browser with zero signup to see how bid normalization and flagging work on sample data. |
+| **Quick 2-Minute Test Drive** | [🌐 Free Interactive Web Tool](https://hyvoid.github.io/construction-bid-leveling/) | Open right in your browser with zero signup to see how bid normalization and flagging work on sample data. |
 | **Real Project Tenders & Client Reports** | [📥 Free Offline Excel Workbook (.xlsx)](https://theseusworkshop.com/l/ticni?utm_source=github&utm_medium=GitHub%20README) | **Free / Pay What You Want ($0+)**. Copy-paste up to 996 BOQ rows, save permanent tender records locally, keep sensitive bid pricing 100% private offline, and reuse it on every future project. |
 
 > **Ready to level your next set of quotes in minutes?**
