@@ -23,7 +23,7 @@ Compare competing subcontractor quotes on a true like-for-like basis, automatica
 >
 > - [📥 Download the Free Offline Excel Bid Leveling Template (.xlsx — Pay What You Want, $0+)](https://theseusworkshop.com/l/ticni?utm_source=github&utm_medium=GitHub%20README)
 > - [🌐 Try the Instant Interactive Web Demo (Browser-Based, Zero Signup)](https://hyvoid.github.io/construction-bid-leveling-excel-template/)
-> - [👀 Preview the Spreadsheet Layout in Google Sheets](https://docs.google.com/spreadsheets/d/1MZp-KcN4Z7-nlfqTShr9MCTEwTXcSkkc/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+> - 💬 **Prefer a Free Google Sheets Copy?** If store checkout (`$0` / Pay What You Want) is not convenient, leave your **email address** and the **repository name (`construction-bid-leveling-excel-template`)** in [GitHub Discussions — Questions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) — we will send you a free Google Sheets download link within 24 hours. *(After receiving it, download as `.xlsx` and run final calculations in Microsoft Excel for full dynamic-array formula support.)*
 
 ---
 
@@ -44,13 +44,6 @@ This ready-to-use **construction bid comparison sheet** turns hours of error-pro
 
 ---
 
-## Live Spreadsheet Preview
-
-Want to inspect the exact layout, tab structure, and clean dashboard output before downloading? Explore the read-only preview in Google Sheets:
-
-**[👀 View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1MZp-KcN4Z7-nlfqTShr9MCTEwTXcSkkc/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Compatibility Note:** Google Sheets may show occasional `#NAME?` warnings on preview because this workbook uses modern Microsoft Excel dynamic-array formulas. These are preview-only compatibility artifacts—download and open the `.xlsx` file in **Microsoft Excel** for full, seamless automation.
 
 ---
 
