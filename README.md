@@ -427,7 +427,7 @@ This workbook is maintained and improved through practical use and user feedback
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-bid-leveling-excel-template/issues/new?template=template_feedback.yml) *(please include the workbook version, relevant workflow area such as BOQ mapping, bid normalization, or unit-rate check, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-bid-leveling/issues/new?template=template_feedback.yml) *(please include the workbook version, relevant workflow area such as BOQ mapping, bid normalization, or unit-rate check, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share synthetic or de-identified sample data only. Do not submit client addresses, construction drawings, live tender documents, subcontractor names or quotes, actual bid rates, raw project workbooks, or screenshots containing confidential commercial pricing in public GitHub issues or discussions._
@@ -448,8 +448,8 @@ Theseus Workshop turns established business and operational logic into practical
 Explore other Excel toolkits that support adjacent stages of construction estimating, BOQ preparation, and project cost control:
 
 - [Construction Estimating](https://github.com/HyVoid/construction-estimating) — Standardize tender estimating and turn completed estimates into reusable cost libraries.
-- [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/aia-construction-cost-tracker-excel) — Track construction estimates against actual project costs in structured AIA-standard formats.
-- [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management-excel) — Connect project budgets, change orders, progress billing, and cash flow in one control workbook.
+- [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/AIA-Construction-Estimating) — Track construction estimates against actual project costs in structured AIA-standard formats.
+- [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management) — Connect project budgets, change orders, progress billing, and cash flow in one control workbook.
 - [Residential BOQ Template](https://github.com/HyVoid/residential-boq-template) — Build residential BOQ estimates and track approved budgets against actual spending.
 - [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a complete BOQ.
 
