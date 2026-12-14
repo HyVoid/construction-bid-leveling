@@ -427,7 +427,7 @@ This workbook is maintained and improved through practical use and user feedback
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-bid-leveling/issues/new?template=template_feedback.yml) *(please include the workbook version, relevant workflow area such as BOQ mapping, bid normalization, or unit-rate check, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/construction-bid-leveling/issues/new?template=bug-report.yml) *(please include the workbook version, relevant workflow area such as BOQ mapping, bid normalization, or unit-rate check, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share synthetic or de-identified sample data only. Do not submit client addresses, construction drawings, live tender documents, subcontractor names or quotes, actual bid rates, raw project workbooks, or screenshots containing confidential commercial pricing in public GitHub issues or discussions._
