@@ -450,8 +450,8 @@ Explore other Excel toolkits that support adjacent stages of construction estima
 - [Construction Estimating](https://github.com/HyVoid/construction-estimating) — Standardize tender estimating and turn completed estimates into reusable cost libraries.
 - [AIA Construction Estimating Cost Tracking Workbook](https://github.com/HyVoid/AIA-Construction-Estimating) — Track construction estimates against actual project costs in structured AIA-standard formats.
 - [Construction Project Management Excel](https://github.com/HyVoid/construction-project-management) — Connect project budgets, change orders, progress billing, and cash flow in one control workbook.
-- [Residential BOQ Template](https://github.com/HyVoid/residential-boq-template) — Build residential BOQ estimates and track approved budgets against actual spending.
-- [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a complete BOQ.
+- [Residential BOQ Template](https://github.com/HyVoid/Residential-Construction-Estimating) — Build residential BOQ estimates and track approved budgets against actual spending.
+- [Tunnel Drill and Blast Cost Estimation BOQ Engine](https://github.com/HyVoid/tunnel-cost-estimating) — Estimate drill-and-blast tunnel excavation, support, equipment, and labor into a complete BOQ.
 
 ---
 
